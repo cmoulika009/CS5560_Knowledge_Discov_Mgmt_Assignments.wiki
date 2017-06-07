@@ -23,6 +23,27 @@ IntelliJ, Scala, PyCharm, ZenHub, GitHub, Maven, Python
 
 <h3><b><u>Creating and Using ZenHub Tool</u></b></h3>
 
+Once the ZenHub is integrated, in GitHub we can create board,milestones,iterations etc. Initially new board is created under our repository which looks as shown below. Here we can further add issues under milestones and change the issue progress.
+
+<img src="https://github.com/cmoulika009/CS5560_Knowledge_Discov_Mgmt_Assignments/blob/master/Assignment-1A-ProjectManagement-BuildTools/Documentation/Images/KDM%20New%20Board.JPG">
+
+Next 3 milestones Iteration 1,Iteration 2,Iteration 3 are created. Each milestone is created with start date, end date and description
+
+<img src="https://github.com/cmoulika009/CS5560_Knowledge_Discov_Mgmt_Assignments/blob/master/Assignment-1A-ProjectManagement-BuildTools/Documentation/Images/Milestones.jpg">
+
+Under each milestone 5 tasks are created, each task is assigned to its respective pipelines such as New Issue, Icebox, Backlog, In-Progress, Review, Done and Closed. Also each task is given a Story Point i.e. an estimate which is used measure the effort required to implement tasks.
+<div align="center">
+<p><b><u>Iteration-1 Issues</u></b></p></div>
+<img src="https://github.com/cmoulika009/CS5560_Knowledge_Discov_Mgmt_Assignments/blob/master/Assignment-1A-ProjectManagement-BuildTools/Documentation/Images/Iteration-1-Issues.JPG">
+<br/><br/>
+<div align="center">
+<p><b><u>Iteration-2 Issues</u></b></p></div>
+<img src="https://github.com/cmoulika009/CS5560_Knowledge_Discov_Mgmt_Assignments/blob/master/Assignment-1A-ProjectManagement-BuildTools/Documentation/Images/Iteration-2-Issues.JPG">
+<br/><br/>
+<div align="center">
+<p><b><u>Iteration-3 Issues</u></b></p></div>
+<img src="https://github.com/cmoulika009/CS5560_Knowledge_Discov_Mgmt_Assignments/blob/master/Assignment-1A-ProjectManagement-BuildTools/Documentation/Images/Iteration-3-Issues.JPG">
+
 <h3><b><u>References</u></b></h3>
 
 <a href="https://umkc.app.box.com/s/90c0bbpo3jfnwonrtu45q7b313pn58c3">https://umkc.app.box.com/s/90c0bbpo3jfnwonrtu45q7b313pn58c3</a>
