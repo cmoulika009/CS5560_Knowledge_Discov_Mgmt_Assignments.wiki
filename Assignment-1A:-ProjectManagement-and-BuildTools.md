@@ -21,6 +21,12 @@ IntelliJ, Scala, PyCharm, ZenHub, GitHub, Maven, Python
 
 <h3><b><u>Creating GitHub Account and Managing Repositories</u></b></h3>
 
+Initially repository 'CS5560_Knowledge_Discov_Mgmt_Assignments' is created in remote GitHub and cloned it to local machine.
+
+<img src="https://github.com/cmoulika009/CS5560_Knowledge_Discov_Mgmt_Assignments/blob/master/Assignment-1A-ProjectManagement-BuildTools/Documentation/Images/New%20Repository.JPG">
+<br/><br/>
+<img src="https://github.com/cmoulika009/CS5560_Knowledge_Discov_Mgmt_Assignments/blob/master/Assignment-1A-ProjectManagement-BuildTools/Documentation/Images/Clone%20Local.JPG">
+
 <h3><b><u>Creating and Using ZenHub Tool</u></b></h3>
 
 Once the ZenHub is integrated, in GitHub we can create board,milestones,iterations etc. Initially new board is created under our repository which looks as shown below. Here we can further add issues under milestones and change the issue progress.
@@ -43,7 +49,7 @@ Under each milestone 5 tasks are created, each task is assigned to its respectiv
 <div align="center">
 <p><b><u>Iteration-3 Issues</u></b></p></div>
 <img src="https://github.com/cmoulika009/CS5560_Knowledge_Discov_Mgmt_Assignments/blob/master/Assignment-1A-ProjectManagement-BuildTools/Documentation/Images/Iteration-3-Issues.JPG">
-
+<br/><br/>
 For each iteration analysis graph is generated based on give parameters and issues.
 
 <div align="center">
