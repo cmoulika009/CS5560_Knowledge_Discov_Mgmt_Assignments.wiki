@@ -44,6 +44,20 @@ Under each milestone 5 tasks are created, each task is assigned to its respectiv
 <p><b><u>Iteration-3 Issues</u></b></p></div>
 <img src="https://github.com/cmoulika009/CS5560_Knowledge_Discov_Mgmt_Assignments/blob/master/Assignment-1A-ProjectManagement-BuildTools/Documentation/Images/Iteration-3-Issues.JPG">
 
+For each iteration analysis graph is generated based on give parameters and issues.
+
+<div align="center">
+<p><b><u>Iteration-1 Burndown Chart</u></b></p></div>
+<img src="https://github.com/cmoulika009/CS5560_Knowledge_Discov_Mgmt_Assignments/blob/master/Assignment-1A-ProjectManagement-BuildTools/Documentation/Images/Iteration-1-Chart.JPG">
+<br/><br/>
+<div align="center">
+<p><b><u>Iteration-2 Burndown Chart</u></b></p></div>
+<img src="https://github.com/cmoulika009/CS5560_Knowledge_Discov_Mgmt_Assignments/blob/master/Assignment-1A-ProjectManagement-BuildTools/Documentation/Images/Iteration-2-Chart.JPG">
+<br/><br/>
+<div align="center">
+<p><b><u>Iteration-3 Burndown Chart</u></b></p></div>
+<img src="https://github.com/cmoulika009/CS5560_Knowledge_Discov_Mgmt_Assignments/blob/master/Assignment-1A-ProjectManagement-BuildTools/Documentation/Images/Iteration-3-Chart.JPG">
+
 <h3><b><u>References</u></b></h3>
 
 <a href="https://umkc.app.box.com/s/90c0bbpo3jfnwonrtu45q7b313pn58c3">https://umkc.app.box.com/s/90c0bbpo3jfnwonrtu45q7b313pn58c3</a>
