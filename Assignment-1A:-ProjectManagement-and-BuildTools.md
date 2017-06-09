@@ -24,6 +24,13 @@ Initially Pycharm is installed and new Python project 'pythonLibraryUsage' is cr
 <img src="https://github.com/cmoulika009/CS5560_Knowledge_Discov_Mgmt_Assignments/blob/master/Tutorial-1-IntelliJ%2CPyCharm%2CGitHub%2CZenHub-CoreNLP/Tutorial-1A-ProjectManagement-BuildTools/Documentation/Images/Pillow_Pkg.jpg">
 
 <img src="https://github.com/cmoulika009/CS5560_Knowledge_Discov_Mgmt_Assignments/blob/master/Tutorial-1-IntelliJ%2CPyCharm%2CGitHub%2CZenHub-CoreNLP/Tutorial-1A-ProjectManagement-BuildTools/Documentation/Images/Pillow_Pkg1.jpg">
+<br/><br/>
+I used this library in my simple program which crops the image with given dimensions as shown below. 
+Initially <b>import PIL.Image</b> is used to implement installed PILLOW library in code. Later based on original image dimensions <b>img.crop()</b> function is used to crop the image.
+<br/><br/>
+<img src="https://github.com/cmoulika009/CS5560_Knowledge_Discov_Mgmt_Assignments/blob/master/Tutorial-1-IntelliJ%2CPyCharm%2CGitHub%2CZenHub-CoreNLP/Tutorial-1A-ProjectManagement-BuildTools/Documentation/Images/Python_Prog.jpg">
+
+<img src="https://github.com/cmoulika009/CS5560_Knowledge_Discov_Mgmt_Assignments/blob/master/Tutorial-1-IntelliJ%2CPyCharm%2CGitHub%2CZenHub-CoreNLP/Tutorial-1A-ProjectManagement-BuildTools/Documentation/Images/Python_Output.jpg">
 
 <h3><b><u>Creating GitHub Account and Managing Repositories</u></b></h3>
 
@@ -32,6 +39,14 @@ Initially repository 'CS5560_Knowledge_Discov_Mgmt_Assignments' is created in re
 <img src="https://github.com/cmoulika009/CS5560_Knowledge_Discov_Mgmt_Assignments/blob/master/Tutorial-1-IntelliJ%2CPyCharm%2CGitHub%2CZenHub-CoreNLP/Tutorial-1A-ProjectManagement-BuildTools/Documentation/Images/New%20Repository.JPG">
 <br/><br/>
 <img src="https://github.com/cmoulika009/CS5560_Knowledge_Discov_Mgmt_Assignments/blob/master/Tutorial-1-IntelliJ%2CPyCharm%2CGitHub%2CZenHub-CoreNLP/Tutorial-1A-ProjectManagement-BuildTools/Documentation/Images/Clone%20Local.JPG">
+
+Once the repository is created and cloned to local successfully, the developed Scala and Python code is moved from local to remote repository as shown below
+
+<img src="https://github.com/cmoulika009/CS5560_Knowledge_Discov_Mgmt_Assignments/blob/master/Tutorial-1-IntelliJ%2CPyCharm%2CGitHub%2CZenHub-CoreNLP/Tutorial-1A-ProjectManagement-BuildTools/Documentation/Images/Commit%20Code.jpg">
+<br/><br/>
+Once the code is committed to remote repository the project is displayed in GitHub in below link
+<br/><br/>
+<a href="https://github.com/cmoulika009/CS5560_Knowledge_Discov_Mgmt_Assignments/tree/master/Tutorial-1-IntelliJ%2CPyCharm%2CGitHub%2CZenHub-CoreNLP/Tutorial-1A-ProjectManagement-BuildTools/Source">https://github.com/cmoulika009/CS5560_Knowledge_Discov_Mgmt_Assignments/tree/master/Tutorial-1-IntelliJ%2CPyCharm%2CGitHub%2CZenHub-CoreNLP/Tutorial-1A-ProjectManagement-BuildTools/Source</a><br/>
 
 <h3><b><u>Creating and Using ZenHub Tool</u></b></h3>
 
