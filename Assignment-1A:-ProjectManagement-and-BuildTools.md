@@ -19,6 +19,12 @@ IntelliJ, Scala, PyCharm, ZenHub, GitHub, Maven, Python
 
 <h3><b><u>Creating Python Project</u></b></h3>
 
+Initially Pycharm is installed and new Python project 'pythonLibraryUsage' is created. Then installed <b>Pillow</b> library under Python Interpreter to used this library in my project. Pillow is friendly PIL fork, PIL is the Python Imaging Library used for image manipulation.
+
+<img src="https://github.com/cmoulika009/CS5560_Knowledge_Discov_Mgmt_Assignments/blob/master/Tutorial-1-IntelliJ%2CPyCharm%2CGitHub%2CZenHub-CoreNLP/Tutorial-1A-ProjectManagement-BuildTools/Documentation/Images/Pillow_Pkg.jpg">
+
+<img src="https://github.com/cmoulika009/CS5560_Knowledge_Discov_Mgmt_Assignments/blob/master/Tutorial-1-IntelliJ%2CPyCharm%2CGitHub%2CZenHub-CoreNLP/Tutorial-1A-ProjectManagement-BuildTools/Documentation/Images/Pillow_Pkg1.jpg">
+
 <h3><b><u>Creating GitHub Account and Managing Repositories</u></b></h3>
 
 Initially repository 'CS5560_Knowledge_Discov_Mgmt_Assignments' is created in remote GitHub and cloned it to local machine.
