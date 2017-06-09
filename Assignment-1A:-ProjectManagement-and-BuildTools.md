@@ -15,9 +15,28 @@ In this assignment the below main tasks are performed using various tools
 
 IntelliJ, Scala, PyCharm, ZenHub, GitHub, Maven, Python
 
-<h3><b><u>Creating Scala Project</u></b></h3>
+<h3><b><u>Creating Scala Project and Adding Library to SBT</u></b></h3>
 
-<h3><b><u>Creating Python Project</u></b></h3>
+Intially new Scala project with SBT is created in IntelliJ. First a simple scala program with a print statement is executed without adding library dependencies as shown below.
+
+<img src="https://github.com/cmoulika009/CS5560_Knowledge_Discov_Mgmt_Assignments/blob/master/Tutorial-1-IntelliJ%2CPyCharm%2CGitHub%2CZenHub-CoreNLP/Tutorial-1A-ProjectManagement-BuildTools/Documentation/Images/SBT-1.jpg">
+
+Next below Scala Logging Library dependencies are added in build.sbt. After saving build.sbt file IntelliJ will start downloading the dependencies. These downloaded libraries are visible under External libraries.
+
+<b>libraryDependencies ++= Seq (<br/>
+  "com.typesafe.scala-logging" %% "scala-logging" % "3.5.0",<br/>
+  "ch.qos.logback" % "logback-classic" % "1.1.7"<br/>
+)</b><br/>
+
+<img src="https://github.com/cmoulika009/CS5560_Knowledge_Discov_Mgmt_Assignments/blob/master/Tutorial-1-IntelliJ%2CPyCharm%2CGitHub%2CZenHub-CoreNLP/Tutorial-1A-ProjectManagement-BuildTools/Documentation/Images/SBT-2.jpg">
+
+Now we have access to Scala Logging from our application.So,library is used by adding the LazyLogging trait as shown below
+
+<img src="https://github.com/cmoulika009/CS5560_Knowledge_Discov_Mgmt_Assignments/blob/master/Tutorial-1-IntelliJ%2CPyCharm%2CGitHub%2CZenHub-CoreNLP/Tutorial-1A-ProjectManagement-BuildTools/Documentation/Images/SBT-3.jpg">
+<br/><br/>
+As we see difference between print() and logger.info(), Scala Logging provides additional data points such as time followed by the function and class where the logger.info() was called
+
+<h3><b><u>Creating Python Project and Adding Library to Python Interpreter</u></b></h3>
 
 Initially Pycharm is installed and new Python project 'pythonLibraryUsage' is created. Then installed <b>Pillow</b> library under Python Interpreter to used this library in my project. Pillow is friendly PIL fork, PIL is the Python Imaging Library used for image manipulation.
 
