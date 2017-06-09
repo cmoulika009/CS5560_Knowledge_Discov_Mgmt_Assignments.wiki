@@ -107,3 +107,5 @@ For each iteration analysis graph is generated based on give parameters and issu
 <h3><b><u>References</u></b></h3>
 
 <a href="https://umkc.app.box.com/s/90c0bbpo3jfnwonrtu45q7b313pn58c3">https://umkc.app.box.com/s/90c0bbpo3jfnwonrtu45q7b313pn58c3</a>
+
+<a href="https://github.com/typesafehub/scala-logging">https://github.com/typesafehub/scala-logging</a>
