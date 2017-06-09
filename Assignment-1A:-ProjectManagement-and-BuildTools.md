@@ -1,6 +1,6 @@
 <BODY>
 <H1 ALIGN="CENTER">GITHUB PROJECT MANAGEMENT & BUILD TOOLS</H1>
-<p style="font-size: 30px"><b>Class Id:</b> 3<br/><b>Student Id:</b> 16234180<br/><b>Student Name:</b> Moulika Chadalavada</p>
+<p style="font-size: 30px"><b>Class Id:</b> 1<br/><b>Student Id:</b> 16234180<br/><b>Student Name:</b> Moulika Chadalavada</p>
 <hr/>
 <h3><b><u>Objective</u></b></h3>
 
@@ -23,46 +23,46 @@ IntelliJ, Scala, PyCharm, ZenHub, GitHub, Maven, Python
 
 Initially repository 'CS5560_Knowledge_Discov_Mgmt_Assignments' is created in remote GitHub and cloned it to local machine.
 
-<img src="https://github.com/cmoulika009/CS5560_Knowledge_Discov_Mgmt_Assignments/blob/master/Assignment-1A-ProjectManagement-BuildTools/Documentation/Images/New%20Repository.JPG">
+<img src="https://github.com/cmoulika009/CS5560_Knowledge_Discov_Mgmt_Assignments/blob/master/Tutorial-1-IntelliJ%2CPyCharm%2CGitHub%2CZenHub-CoreNLP/Tutorial-1A-ProjectManagement-BuildTools/Documentation/Images/New%20Repository.JPG">
 <br/><br/>
-<img src="https://github.com/cmoulika009/CS5560_Knowledge_Discov_Mgmt_Assignments/blob/master/Assignment-1A-ProjectManagement-BuildTools/Documentation/Images/Clone%20Local.JPG">
+<img src="https://github.com/cmoulika009/CS5560_Knowledge_Discov_Mgmt_Assignments/blob/master/Tutorial-1-IntelliJ%2CPyCharm%2CGitHub%2CZenHub-CoreNLP/Tutorial-1A-ProjectManagement-BuildTools/Documentation/Images/Clone%20Local.JPG">
 
 <h3><b><u>Creating and Using ZenHub Tool</u></b></h3>
 
 Once the ZenHub is integrated, in GitHub we can create board,milestones,iterations etc. Initially new board is created under our repository which looks as shown below. Here we can further add issues under milestones and change the issue progress.
 
-<img src="https://github.com/cmoulika009/CS5560_Knowledge_Discov_Mgmt_Assignments/blob/master/Assignment-1A-ProjectManagement-BuildTools/Documentation/Images/KDM%20New%20Board.JPG">
+<img src="https://github.com/cmoulika009/CS5560_Knowledge_Discov_Mgmt_Assignments/blob/master/Tutorial-1-IntelliJ%2CPyCharm%2CGitHub%2CZenHub-CoreNLP/Tutorial-1A-ProjectManagement-BuildTools/Documentation/Images/KDM%20New%20Board.JPG">
 
 Next 3 milestones Iteration 1,Iteration 2,Iteration 3 are created. Each milestone is created with start date, end date and description
 
-<img src="https://github.com/cmoulika009/CS5560_Knowledge_Discov_Mgmt_Assignments/blob/master/Assignment-1A-ProjectManagement-BuildTools/Documentation/Images/Milestones.jpg">
+<img src="https://github.com/cmoulika009/CS5560_Knowledge_Discov_Mgmt_Assignments/blob/master/Tutorial-1-IntelliJ%2CPyCharm%2CGitHub%2CZenHub-CoreNLP/Tutorial-1A-ProjectManagement-BuildTools/Documentation/Images/Milestones.jpg">
 
 Under each milestone 5 tasks are created, each task is assigned to its respective pipelines such as New Issue, Icebox, Backlog, In-Progress, Review, Done and Closed. Also each task is given a Story Point i.e. an estimate which is used measure the effort required to implement tasks.
 <div align="center">
 <p><b><u>Iteration-1 Issues</u></b></p></div>
-<img src="https://github.com/cmoulika009/CS5560_Knowledge_Discov_Mgmt_Assignments/blob/master/Assignment-1A-ProjectManagement-BuildTools/Documentation/Images/Iteration-1-Issues.JPG">
+<img src="https://github.com/cmoulika009/CS5560_Knowledge_Discov_Mgmt_Assignments/blob/master/Tutorial-1-IntelliJ%2CPyCharm%2CGitHub%2CZenHub-CoreNLP/Tutorial-1A-ProjectManagement-BuildTools/Documentation/Images/Iteration-1-Issues.JPG">
 <br/><br/>
 <div align="center">
 <p><b><u>Iteration-2 Issues</u></b></p></div>
-<img src="https://github.com/cmoulika009/CS5560_Knowledge_Discov_Mgmt_Assignments/blob/master/Assignment-1A-ProjectManagement-BuildTools/Documentation/Images/Iteration-2-Issues.JPG">
+<img src="https://github.com/cmoulika009/CS5560_Knowledge_Discov_Mgmt_Assignments/blob/master/Tutorial-1-IntelliJ%2CPyCharm%2CGitHub%2CZenHub-CoreNLP/Tutorial-1A-ProjectManagement-BuildTools/Documentation/Images/Iteration-2-Issues.JPG">
 <br/><br/>
 <div align="center">
 <p><b><u>Iteration-3 Issues</u></b></p></div>
-<img src="https://github.com/cmoulika009/CS5560_Knowledge_Discov_Mgmt_Assignments/blob/master/Assignment-1A-ProjectManagement-BuildTools/Documentation/Images/Iteration-3-Issues.JPG">
+<img src="https://github.com/cmoulika009/CS5560_Knowledge_Discov_Mgmt_Assignments/blob/master/Tutorial-1-IntelliJ%2CPyCharm%2CGitHub%2CZenHub-CoreNLP/Tutorial-1A-ProjectManagement-BuildTools/Documentation/Images/Iteration-3-Issues.JPG">
 <br/><br/>
 For each iteration analysis graph is generated based on give parameters and issues.
 
 <div align="center">
 <p><b><u>Iteration-1 Burndown Chart</u></b></p></div>
-<img src="https://github.com/cmoulika009/CS5560_Knowledge_Discov_Mgmt_Assignments/blob/master/Assignment-1A-ProjectManagement-BuildTools/Documentation/Images/Iteration-1-Chart.JPG">
+<img src="https://github.com/cmoulika009/CS5560_Knowledge_Discov_Mgmt_Assignments/blob/master/Tutorial-1-IntelliJ%2CPyCharm%2CGitHub%2CZenHub-CoreNLP/Tutorial-1A-ProjectManagement-BuildTools/Documentation/Images/Iteration-1-Chart.JPG">
 <br/><br/>
 <div align="center">
 <p><b><u>Iteration-2 Burndown Chart</u></b></p></div>
-<img src="https://github.com/cmoulika009/CS5560_Knowledge_Discov_Mgmt_Assignments/blob/master/Assignment-1A-ProjectManagement-BuildTools/Documentation/Images/Iteration-2-Chart.JPG">
+<img src="https://github.com/cmoulika009/CS5560_Knowledge_Discov_Mgmt_Assignments/blob/master/Tutorial-1-IntelliJ%2CPyCharm%2CGitHub%2CZenHub-CoreNLP/Tutorial-1A-ProjectManagement-BuildTools/Documentation/Images/Iteration-2-Chart.JPG">
 <br/><br/>
 <div align="center">
 <p><b><u>Iteration-3 Burndown Chart</u></b></p></div>
-<img src="https://github.com/cmoulika009/CS5560_Knowledge_Discov_Mgmt_Assignments/blob/master/Assignment-1A-ProjectManagement-BuildTools/Documentation/Images/Iteration-3-Chart.JPG">
+<img src="https://github.com/cmoulika009/CS5560_Knowledge_Discov_Mgmt_Assignments/blob/master/Tutorial-1-IntelliJ%2CPyCharm%2CGitHub%2CZenHub-CoreNLP/Tutorial-1A-ProjectManagement-BuildTools/Documentation/Images/Iteration-3-Chart.JPG">
 
 <h3><b><u>References</u></b></h3>
 
