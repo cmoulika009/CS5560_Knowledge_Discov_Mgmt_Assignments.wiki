@@ -1,5 +1,5 @@
 <BODY>
-<H1 ALIGN="CENTER">GITHUB PROJECT MANAGEMENT & BUILD TOOLS</H1>
+<H1 ALIGN="CENTER">CoreNLP and Question Answering System</H1>
 <p style="font-size: 30px"><b>Class Id:</b> 1<br/><b>Student Id:</b> 16234180<br/><b>Student Name:</b> Moulika Chadalavada</p>
 <hr/>
 <h3><b><u>Objective</u></b></h3>
